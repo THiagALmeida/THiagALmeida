@@ -21,7 +21,5 @@
   <img height="195" src="./achi.gif" alt="gif"/>
 </div>
 
-<div align="center">
-  <img width="100%" src="./manga-contrib.svg" alt="Gráfico de contribuições estilo mangá"/>
-</div>
+
  
