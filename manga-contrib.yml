@@ -1,12 +1,9 @@
-name: Grafico contribuicoes
+name: Grafico manga de contribuicoes
 
 on:
   schedule:
     - cron: "17 6 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [scripts/manga_contrib.py]
 
 permissions:
   contents: write
@@ -22,7 +19,7 @@ jobs:
       - name: Gerar SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/manga_contrib.py ${{ github.repository_owner }}
+        run: python manga_contrib.py ${{ github.repository_owner }}
       - name: Commitar se mudou
         run: |
           git config user.name "github-actions[bot]"
