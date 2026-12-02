@@ -17,6 +17,7 @@
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=THiagALmeida&show_icons=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&border_color=6E7681" alt="Estatísticas do GitHub"/>
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=THiagALmeida&layout=compact&langs_count=10&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&border_color=6E7681" alt="Linguagens mais usadas"/>
   <br><br>
-  <img src="https://streak-stats.demolab.com?user=THiagALmeida&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border=6E7681&stroke=6E7681" alt="Sequência de contribuições"/>
+  <img height="195" src="https://streak-stats.demolab.com?user=THiagALmeida&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border=6E7681&stroke=6E7681" alt="Sequência de contribuições"/>
+  <img height="195" src="./achi.gif" alt="gif"/>
 </div>
  
